@@ -1,0 +1,157 @@
+@use '../utils/variables' as vars;
+@use '../utils/mixins' as mixins;
+
+.feed{
+  display: grid;
+  gap: 8px;
+
+  .post{
+  background: vars.$surface;
+
+  &__thumb img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  &__stats{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+
+  &__stat{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 500;
+    font-size: 14px;
+  }
+
+ &__label{
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  &__icon{
+    width:18px;
+    height: 18px;
+    object-fit: contain;
+  }
+
+  &__date{
+    font-size: 14px;
+    font-weight: 500;
+  }
+}
+
+  &--rows{
+    .post{
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      align-items: center;
+      gap: 20px;
+
+      @include mixins.on-tablet{
+        grid-template-columns: 86px 1fr;
+      }
+
+      &__thumb{
+        height: 100%;
+
+        img{
+          object-fit: cover;
+        }
+      }
+
+      &__info{
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+        
+        @include mixins.on-tablet{
+          flex-direction: row;
+        }
+      }
+
+      &__col{
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        &:last-child{
+          margin-top: 5px;
+        }
+      }
+
+      
+
+    }
+  }
+
+  &--tiles{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 8px;
+
+    @include mixins.on-tablet{
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .post{
+      padding-bottom: 12px;
+
+      &__thumb{
+        margin-bottom: 12px;
+      }
+
+      &__info{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding-inline: 12px;
+      }
+
+      &__label{
+        margin-bottom: 8px;
+      }
+
+      &__stats{
+        flex-direction: column;
+        align-items: start;
+        gap: 5px;
+      }
+
+      &__col{
+
+        &:last-child{
+          margin-top: 24px;
+          grid-column: 1/-1;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+
+          @include mixins.on-desktop{
+            align-items: baseline;
+          }
+        }
+      }
+
+      &__label{
+        font-size: 14px;
+      }
+
+      &__date{
+        font-size: 12px;
+        flex-shrink: 0;
+      }
+    }
+  }
+}
+
+
+
+.load-more{
+  margin-top: 35px;
+}
+

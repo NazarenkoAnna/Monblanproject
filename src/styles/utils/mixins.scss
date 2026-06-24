@@ -1,0 +1,13 @@
+@use '../utils/variables' as vars;
+
+@mixin on-tablet(){
+  @media (min-width:vars.$tablet-min-width){
+    @content
+  }
+};
+
+@mixin on-desktop(){
+  @media (min-width:vars.$desktop-min-width){
+    @content
+  }
+};

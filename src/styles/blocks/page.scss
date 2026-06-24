@@ -1,0 +1,50 @@
+@use '../utils/variables' as vars;
+@use '../utils/mixins' as mixins;
+
+.page{
+  padding: 20px 0 60px;
+}
+
+.container{
+  width: 100%;
+  padding-inline: 20px;
+
+  @include mixins.on-desktop{
+    max-width: 836px;
+    margin: 0 auto;
+    padding-inline: 0;
+  }
+}
+
+.view-switcher{
+  display: flex;
+  justify-content: end;
+  gap: 20px;
+  margin-bottom: 20px;
+
+  &__btn{
+    border: none;
+    background-color: transparent;
+    width: 24px;
+    height: 24px;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+
+    &--tiles{
+      background-image: url(../images/Tiles.svg);
+    }
+
+    &--tiles.active{
+      background-image: url(../images/TilesActive.svg);
+    }
+
+    &--rows{
+      background-image: url(../images/Rows.svg);
+    }
+
+    &--rows.active{
+      background-image: url(../images/RowsActive.svg);
+    }
+  }
+}

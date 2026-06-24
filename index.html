@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Monblanproject photo feed with grid and list views"/>
+  <link rel="icon" href="src/images/Logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="src/styles/styles.scss">
+  <title>Monblanproject</title>
+</head>
+<body class="body">
+  <header class="header">
+    <div class="profile">
+      <a href="#" class="profile__logo">
+        <img src="src/images/Logo.svg" alt="Monblanproject Logo">
+      </a>
+      <div class="profile__info">
+        <div class="profile__top">
+          <h1 class="profile__name">monblanproject</h1>
+          <a href="#" class="profile__start">
+            Start on 17-02-2016
+          </a>
+        </div>
+        <div class="profile__stats">
+          <p class="profile__stats-item"><strong>870</strong> posts</p>
+          <p class="profile__stats-item"><strong>11,787</strong> followers</p>
+          <p class="profile__stats-item"><strong>112</strong> following</p>
+        </div>
+        <div class="profile__filters">
+          <p>Date</p> 
+          <div class="profile__filters--field">
+            <input id="from" type="text" placeholder="from">
+            <button type="button" class="profile__filters--field-clear" data-target="from">
+              <img src="src/images/Close.svg" alt="close">
+            </button>
+            <img class="profile__filters--field-calendar" src="src/images/Calendar.svg" alt="calendar">
+          </div>
+          <div class="profile__filters--field">
+            <input id="to" type="text" placeholder="to">
+            <button type="button" class="profile__filters--field-clear" data-target="to">
+              <img src="src/images/Close.svg" alt="close">
+            </button>
+            <img class="profile__filters--field-calendar" src="src/images/Calendar.svg" alt="calendar">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="page">
+    <div class="container">
+      <div class="view-switcher">
+        <button class="view-switcher__btn view-switcher__btn--tiles" data-view="feed--tiles">
+          
+        </button>
+        <button class="view-switcher__btn view-switcher__btn--rows active" data-view="feed--rows">
+          
+        </button>
+      </div>
+      <section class="feed feed--rows">
+        <article class="post">
+          <div class="post__thumb">
+            <img src="src/images/Post1.webp" alt="post thumb" loading="lazy">
+          </div>
+          <div class="post__info">
+            <div class="post__col post__col--today">
+              <p class="post__label">Today</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  128
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  31
+                </div>
+              </div>
+              
+            </div>
+            <div class="post__col post__col--date">
+              <p class="post__label">9-08-2016</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  67
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  22
+                </div>
+              </div>
+            </div>
+            <div class="post__col">
+              <p class="post__label">Image uploaded</p>
+              <p class="post__date">11-04-2016</p>
+            </div>
+          </div>
+        </article>
+        <article class="post">
+          <div class="post__thumb">
+            <img src="src/images/Post2.webp" alt="post thumb" loading="lazy">
+          </div>
+          <div class="post__info">
+            <div class="post__col post__col--today">
+              <p class="post__label">Today</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  128
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  31
+                </div>
+              </div>
+              
+            </div>
+            <div class="post__col post__col--date">
+              <p class="post__label">9-08-2016</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  67
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  22
+                </div>
+              </div>
+            </div>
+            <div class="post__col">
+              <p class="post__label">Image uploaded</p>
+              <p class="post__date">11-04-2016</p>
+            </div>
+          </div>
+        </article>
+        <article class="post">
+          <div class="post__thumb">
+            <img src="src/images/Post3.webp" alt="post thumb" loading="lazy">
+          </div>
+          <div class="post__info">
+            <div class="post__col post__col--today">
+              <p class="post__label">Today</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  128
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  31
+                </div>
+              </div>
+              
+            </div>
+            <div class="post__col post__col--date">
+              <p class="post__label">9-08-2016</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  67
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  22
+                </div>
+              </div>
+            </div>
+            <div class="post__col">
+              <p class="post__label">Image uploaded</p>
+              <p class="post__date">11-04-2016</p>
+            </div>
+          </div>
+        </article>
+        <article class="post">
+          <div class="post__thumb">
+            <img src="src/images/Post4.webp" alt="post thumb" loading="lazy">
+          </div>
+          <div class="post__info">
+            <div class="post__col post__col--today">
+              <p class="post__label">Today</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  128
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  31
+                </div>
+              </div>
+              
+            </div>
+            <div class="post__col post__col--date">
+              <p class="post__label">9-08-2016</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  67
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  22
+                </div>
+              </div>
+            </div>
+            <div class="post__col">
+              <p class="post__label">Image uploaded</p>
+              <p class="post__date">11-04-2016</p>
+            </div>
+          </div>
+        </article>
+        <article class="post">
+          <div class="post__thumb">
+            <img src="src/images/Post5.webp" alt="post thumb" loading="lazy">
+          </div>
+          <div class="post__info">
+            <div class="post__col post__col--today">
+              <p class="post__label">Today</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  128
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  31
+                </div>
+              </div>
+              
+            </div>
+            <div class="post__col post__col--date">
+              <p class="post__label">9-08-2016</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  67
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  22
+                </div>
+              </div>
+            </div>
+            <div class="post__col">
+              <p class="post__label">Image uploaded</p>
+              <p class="post__date">11-04-2016</p>
+            </div>
+          </div>
+        </article>
+        <article class="post">
+          <div class="post__thumb">
+            <img src="src/images/Post6.webp" alt="post thumb" loading="lazy">
+          </div>
+          <div class="post__info">
+            <div class="post__col post__col--today">
+              <p class="post__label">Today</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  128
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  31
+                </div>
+              </div>
+              
+            </div>
+            <div class="post__col post__col--date">
+              <p class="post__label">9-08-2016</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  67
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  22
+                </div>
+              </div>
+            </div>
+            <div class="post__col">
+              <p class="post__label">Image uploaded</p>
+              <p class="post__date">11-04-2016</p>
+            </div>
+          </div>
+        </article>
+        <article class="post">
+          <div class="post__thumb">
+            <img src="src/images/Post7.webp" alt="post thumb" loading="lazy">
+          </div>
+          <div class="post__info">
+            <div class="post__col post__col--today">
+              <p class="post__label">Today</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  128
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  31
+                </div>
+              </div>
+              
+            </div>
+            <div class="post__col post__col--date">
+              <p class="post__label">9-08-2016</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  67
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  22
+                </div>
+              </div>
+            </div>
+            <div class="post__col">
+              <p class="post__label">Image uploaded</p>
+              <p class="post__date">11-04-2016</p>
+            </div>
+          </div>
+        </article>
+        <article class="post">
+          <div class="post__thumb">
+            <img src="src/images/Post8.webp" alt="post thumb" loading="lazy">
+          </div>
+          <div class="post__info">
+            <div class="post__col post__col--today">
+              <p class="post__label">Today</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  128
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  31
+                </div>
+              </div>
+              
+            </div>
+            <div class="post__col post__col--date">
+              <p class="post__label">9-08-2016</p>
+              <div class="post__stats">
+                <div class="post__stat">
+                  <img src="src/images/Heart.svg" alt="likes" class="post__icon">
+                  67
+                </div>
+                <div class="post__stat">
+                  <img src="src/images/Comment.svg" alt="comments" class="post__icon">
+                  22
+                </div>
+              </div>
+            </div>
+            <div class="post__col">
+              <p class="post__label">Image uploaded</p>
+              <p class="post__date">11-04-2016</p>
+            </div>
+          </div>
+        </article>
+      </section>
+      <div class="load-more">
+        <button class="button">Load More</button>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="src/js/main.js"></script>
+
+</body>
+</html>
